@@ -287,7 +287,7 @@ Before making any investment decision, consult a **SEBI-registered investment ad
 
 ## Author
 
-**[Hitansh Kapoor]**  
+**Hitansh Kapoor**  
 [LinkedIn](https://linkedin.com/in/hitansh-kapoor) · [Email](mailto:hitansh@live.in)
 
 
