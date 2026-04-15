@@ -1,4 +1,4 @@
-# Equity Portfolio Analyser
+# Equity Portfolio Optimiser
 
 > **Institutional-grade portfolio analytics in a single HTML file.**  
 > Upload your Zerodha Holdings Statement. Get a full quantitative picture of your equity portfolio — Markowitz optimisation, CAPM alpha decomposition, stress testing, and an exact share-level transition plan. Everything runs privately in your browser. No server. No API key. No data ever leaves your device.
